@@ -1,8 +1,20 @@
+import os
 import streamlit as st
+
+try:
+    os.environ["GROQ_API_KEY"] = st.secrets["GROQ_API_KEY"]
+except Exception:
+    pass
 
 from src.generation import MODEL, answer_question
 
+
 st.set_page_config(page_title="Document Q&A", page_icon="📄", layout="wide")
+# import streamlit as st
+
+# from src.generation import MODEL, answer_question
+
+# st.set_page_config(page_title="Document Q&A", page_icon="📄", layout="wide")
 st.title("📄 Document Q&A with Citations")
 st.caption("Answers come only from your documents. Every claim shows its source.")
 
