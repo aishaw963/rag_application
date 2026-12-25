@@ -1,0 +1,336 @@
+question_id,question,gold_document,gold_page,retrieval_hit,retrieved,answer,citations_flagged,answer_correct
+Q001,What conditions must a trading house meet to be exempt from deduction of tax at source?,20186291463931170Brochure_Collectionanddeductionoftaxatsource,27,no,20186291463931170Brochure_Collectionanddeductionoftaxatsource p48 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p32 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p64 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p33 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p3,I could not find this in the documents.,,
+Q002,"If my spouse declares alienage, will I lose my Pakistani citizenship?",Acts And Rules,10,yes,Acts And Rules p10 | Acts And Rules p9 | Acts And Rules p54 | Acts And Rules p29 | Acts And Rules p82,"According to the provisions of the Naturalisation Act as set out in the Rules, a declaration of alienage made by a spouse has a direct effect on the spouse’s citizenship status.  
+- Section 10(2) of the Act states that **the person making the declaration, the wife of that person, and any minor children who are not by birth citizens of Pakistan shall cease to be deemed citizens of Pakistan**.  
+- However, the same section adds that **the wife will not cease to be deemed a citizen unless she has also acquired a new nationality by reason of her husband’s acquisition of that nationality**.
+
+So, if your spouse declares alienage, you would lose your Pakistani citizenship unless you have simultaneously acquired a new nationality through your husband’s acquisition.  
+
+[Acts And Rules, p.10]",,
+Q003,Is income from the sale of trees exempt from tax for a grower in Pakistan?,20186291463739494BasicConceptsIncomeTax,8,yes,20186291463739494BasicConceptsIncomeTax p8 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p29 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p22 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p24 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p28,"Yes. According to the Basic Concepts of Income Tax, “Sale of trees is exempt in the hands of grower as Agriculture income” [20186291463739494BasicConceptsIncomeTax, p.8].",,
+Q004,What qualifies a person as a resident for tax purposes in Pakistan?,20186291463931170Brochure_Collectionanddeductionoftaxatsource,71,no,20186291463739494BasicConceptsIncomeTax p5 | Acts And Rules p76 | Acts And Rules p50 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p22 | Acts And Rules p37,I could not find this in the documents.,,
+Q005,What residence requirements must a person meet to apply for a certificate of naturalization in Pakistan?,Acts And Rules,5,yes,Acts And Rules p5 | Acts And Rules p51 | Acts And Rules p73 | Acts And Rules p6 | Acts And Rules p37,"To be eligible to apply for a certificate of naturalisation in Pakistan, an applicant must satisfy the following residence‑related conditions:
+
+1. **Continuous residence for the 12 months immediately before the application** – the applicant must have lived in Pakistan throughout the whole year that immediately precedes the date of the application.  
+   *[Acts And Rules, p.5]*
+
+2. **Cumulative residence of at least four years in the preceding seven‑year period** – in addition to the 12‑month period, the applicant must have resided in Pakistan for a total of no less than four years during the seven years that immediately precede that 12‑month period.  
+   *[Acts And Rules, p.5]*
+
+3. **Intention to reside in Pakistan** – the applicant must intend, if the application is granted, to continue residing in Pakistan or to enter or continue in the service of the State in Pakistan.  
+   *[Acts And Rules, p.5]*
+
+If the applicant is already resident in Pakistan at the time of making the application, the application is made directly to the Federal Government.  
+*[Acts And Rules, p.51]*",,
+Q006,What does the Certificate of registration of birth in a country outside Pakistan certify?,Acts And Rules,97,yes,Acts And Rules p46 | Acts And Rules p97 | Acts And Rules p68 | Acts And Rules p48 | Acts And Rules p65,"The Certificate of registration of birth in a country outside Pakistan certifies that the birth of the child has been registered for the purposes of the Pakistan Citizenship Act and the Rules made thereunder. [Acts And Rules, p.97]",,
+Q007,What happens if I don't use my indicators during the practical driving test?,GUIDE-FOR-PRACTICAL-DRIVING-TEST-P1-PII-Final,14,yes,GUIDE-FOR-PRACTICAL-DRIVING-TEST-P1-PII-Final p14 | GUIDE-FOR-PRACTICAL-DRIVING-TEST-P1-PII-Final p9 | GUIDE-FOR-PRACTICAL-DRIVING-TEST-P1-PII-Final p15 | GUIDE-FOR-PRACTICAL-DRIVING-TEST-P1-PII-Final p16 | GUIDE-FOR-PRACTICAL-DRIVING-TEST-P1-PII-Final p7,"If you fail to use your indicators when required during the practical driving test, you will be **disqualified immediately**. This is stated in the guide: “The non‑use of indicators where required would result in straight disqualification”【GUIDE‑FOR‑PRACTICAL‑DRIVING‑TEST‑P1‑PII‑Final, p.14】.",,
+Q008,Under what conditions can a wife or widow renounce her Pakistani citizenship according to the Naturalisation Act 1926?,Acts And Rules,29,no,Acts And Rules p37 | Acts And Rules p9 | Acts And Rules p37 | Acts And Rules p7 | Acts And Rules p26,I could not find this in the documents.,,
+Q009,What details must I provide when applying for a Certificate of Domicile in Pakistan?,Acts And Rules,85,no,Acts And Rules p58 | Acts And Rules p42 | Acts And Rules p6 | Acts And Rules p73 | Acts And Rules p68,"To apply for a Certificate of Domicile in Pakistan you must:
+
+1. **Submit an application in Form ‘P’ in duplicate** – the form is the prescribed application for a domicile certificate.  
+   [Acts And Rules, p.58]
+
+2. **Attach an affidavit** that  
+   * affirms the truth of all statements made in the application, and  
+   * confirms that you have **not migrated to India after 1 March 1947** (or, if you did, that you have returned to Pakistan under a permit for resettlement or permanent return issued by an authorized officer).  
+   [Acts And Rules, p.58]
+
+3. **Provide evidence of continuous residence in Pakistan** for at least **one year immediately before the application** and demonstrate your intention to live permanently in Pakistan. The authority may request any additional evidence it deems necessary to verify these facts.  
+   [Acts And Rules, p.58]  
+   [Acts And Rules, p.42]
+
+These are the details and documents that must be supplied when applying for a Certificate of Domicile.",,
+Q010,Which persons are exempt from deduction of tax at source under this section?,20186291463931170Brochure_Collectionanddeductionoftaxatsource,26,no,20186291463931170Brochure_Collectionanddeductionoftaxatsource p48 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p9 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p39 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p64 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p62,"The persons exempt from deduction of tax at source under the motor‑vehicle‑tax section are:
+
+1. Federal Government  
+2. Provincial Government  
+3. Local Government  
+
+[20186291463931170Brochure_Collectionanddeductionoftaxatsource, p.48]",,
+Q011,What happens if the oath of allegiance is not taken within thirty days after the date of the naturalization certificate?,Acts And Rules,23,no,,"ERROR: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m90m2bdwefgt1grwk199bxb9` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5904, Requested 2159. Please try again in 472.5ms. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",,
+Q012,How long does the certificate of citizenship in doubt remain in force?,Acts And Rules,95,no,Acts And Rules p42 | Acts And Rules p9 | Acts And Rules p70 | Acts And Rules p10 | Acts And Rules p7,"The certificate issued under section 19 (the “certificate of citizenship in doubt”) remains in force until it is revoked by the Federal Government.  The Act does not set a fixed expiry period; instead it states that the certificate is conclusive evidence of citizenship unless it is proved to have been obtained by fraud, false representation or concealment of any material fact, and that a revocation, when made, takes effect from the date directed by the Federal Government and cancels the certificate [Acts And Rules, p.42, §19; Acts And Rules, p.9, §179(6)].",,
+Q013,What is the rate of tax deducted at source on profit on debt from securities issued by the Federal Government?,20186291463931170Brochure_Collectionanddeductionoftaxatsource,14,yes,20186291463931170Brochure_Collectionanddeductionoftaxatsource p12 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p16 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p46 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p14 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p9,"The rate of tax deducted at source on profit on debt from securities issued by the Federal Government is **10 %** [20186291463931170Brochure_Collectionanddeductionoftaxatsource, p.14].",,
+Q014,What does 'Annual Average Rate' mean?,20186291463931170Brochure_Collectionanddeductionoftaxatsource,68,yes,20186291463931170Brochure_Collectionanddeductionoftaxatsource p68 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p69 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p3 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p70 | 20186291463739494BasicConceptsIncomeTax p6,"'Annual Average Rate' means the average rate of gross tax (before tax reductions and credits) to the taxable income, i.e. gross tax divided by taxable income. [20186291463931170Brochure_Collectionanddeductionoftaxatsource, p.68]",,
+Q015,"Are certificates of naturalization issued under the Indian Naturalization Act, 1852 still valid in Pakistan after the Naturalization (Amendment) Act, 1952?",Acts And Rules,11,yes,Acts And Rules p11 | Acts And Rules p13 | Acts And Rules p22 | Acts And Rules p31 | Acts And Rules p63,"Yes.  According to the Naturalization (Amendment) Act, 1952, any certificate that had been granted under the Indian Naturalization Act, 1852 (or under the earlier Naturalization Act) before the amendment came into force, and that had not been revoked with respect to Pakistan at the time the amendment commenced, is “deemed to be a certificate of naturalization under this Act as amended by the Naturalization (Amendment) Act, 1952” [Acts And Rules, p.11].",,
+Q016,Under what circumstances is a certificate of domicile not required for a person outside Pakistan at the commencement of the Act?,Acts And Rules,36,yes,Acts And Rules p42 | Acts And Rules p36 | Acts And Rules p58 | Acts And Rules p36 | Acts And Rules p49,"A certificate of domicile is **not required** for a person who is outside Pakistan at the commencement of the Act when:
+
+1. **The person is abroad under the protection of a Pakistan passport**; or  
+2. **The person’s father or the father’s father was residing in Pakistan at the commencement of the Act, or becomes a citizen of Pakistan before the application is made**.  
+
+These conditions are set out in the Act’s provisions on domicile for persons abroad at the time the Act came into force [Acts And Rules, p.36].",,
+Q017,"What is the tax reduction for a taxpayer aged 60 years or more with taxable income not exceeding Rs. 1,000,000?",20186291463931170Brochure_Collectionanddeductionoftaxatsource,8,yes,20186291463931170Brochure_Collectionanddeductionoftaxatsource p8 | 20186291463739494BasicConceptsIncomeTax p5 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p50 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p7 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p62,"The tax liability of a taxpayer aged 60 years or more whose taxable income does not exceed Rs. 1,000,000 is reduced by **fifty percent (50 %)** [20186291463931170Brochure_Collectionanddeductionoftaxatsource, p.8].",,
+Q018,What does the certificate of naturalisation grant to the applicant and their children?,Acts And Rules,20,yes,Acts And Rules p17 | Acts And Rules p20 | Acts And Rules p24 | Acts And Rules p14 | Acts And Rules p6,"The certificate of naturalisation declares that the applicant is **deemed a citizen of Pakistan** and, together with any children who are included in the certificate, is entitled to **all the rights, privileges and capacities that a natural‑born citizen of Pakistan enjoys** (subject only to any rights, privileges or capacities that the certificate explicitly withholds).  It also states that the applicant and the included children are **subject to all the obligations, duties and liabilities of a citizen of Pakistan**.  
+
+- The declaration of citizenship is made in the certificate itself, which states: “the said A, B shall, subject to the provisions of the Act, be deemed, when in Pakistan, to be a citizen of Pakistan and shall be entitled to all the rights, privileges and capacities to which a natural‑born citizen of Pakistan is entitled within Pakistan (excepting such rights, privileges and capacities as are specified below) and shall also within Pakistan be subject to all the obligations, duties and liabilities of a citizen of Pakistan” [Acts And Rules, p.20] (Form C) and [Acts And Rules, p.24] (Form E).  
+
+- The certificate further declares that it **extends to the following children born before the date of this certificate and being minors of the said A, B** [Acts And Rules, p.20] (Form C) and [Acts And Rules, p.24] (Form E).",,
+Q019,What is the name of the form used for applying for Pakistani citizenship by a British subject?,Acts And Rules,88,no,Acts And Rules p56 | Acts And Rules p37 | Acts And Rules p64 | Acts And Rules p51 | Acts And Rules p38,"The form used for applying for Pakistani citizenship by a British subject is **Form “R”**【Acts And Rules, p.56】.",,
+Q020,Which applicants are required to perform the '?' shape test?,GUIDE-FOR-PRACTICAL-DRIVING-TEST-P1-PII-Final,11,yes,GUIDE-FOR-PRACTICAL-DRIVING-TEST-P1-PII-Final p11 | GUIDE-FOR-PRACTICAL-DRIVING-TEST-P1-PII-Final p10 | GUIDE-FOR-PRACTICAL-DRIVING-TEST-P1-PII-Final p7 | GUIDE-FOR-PRACTICAL-DRIVING-TEST-P1-PII-Final p8 | GUIDE-FOR-PRACTICAL-DRIVING-TEST-P1-PII-Final p9,"The “?” shape test is required only for **LTV and LTV‑PSV applicants**【GUIDE‑FOR‑PRACTICAL‑DRIVING‑TEST‑P1‑PII‑Final, p.11】.",,
+Q021,What documents must a person claiming citizenship by descent submit to the Provincial Government?,Acts And Rules,48,yes,Acts And Rules p47 | Acts And Rules p48 | Acts And Rules p49 | Acts And Rules p46 | Acts And Rules p46,"A person claiming citizenship by descent must submit the following to the Provincial Government:
+
+1. **Application form** – Form ‘B’ in triplicate.  
+   [Acts And Rules, p.48]  
+
+2. **Parent’s citizenship proof** – A certificate of citizenship of Pakistan granted to the applicant’s parent.  
+   [Acts And Rules, p.48]  
+
+3. **Proof of relationship** – Evidence establishing the applicant’s relationship with that parent.  
+   [Acts And Rules, p.48]  
+
+4. **Additional documents (if the parent is a citizen of Pakistan by descent only)** – One of the following must also be produced:  
+   a. A certificate of registration of birth at a Pakistan Mission or Consulate in the country where the applicant was born, or at the nearest such Mission/Consulate if none exists in that country.  
+   b. A certificate or documentary proof that the applicant’s parent was in the service of a Government in Pakistan at the time of the applicant’s birth in that other country.  
+   [Acts And Rules, p.48]","Acts And Rules, p.48; Acts And Rules, p.48; Acts And Rules, p.48; Acts And Rules, p.48",
+Q022,"What documentary evidence is required to support the claim of birth of self, parent or grandparent?",Acts And Rules,68,no,Acts And Rules p48 | Acts And Rules p57 | Acts And Rules p65 | Acts And Rules p43 | 29-family-composition-v5.8.2-r2 p3,"The application must be supported by the following documentary evidence:
+
+1. **Evidence of birth** – documents that prove the birth of the applicant, the applicant’s parent, or the applicant’s grand‑parent.  
+2. **Evidence of renunciation** – documents showing that the applicant has renounced any other nationality.  
+3. **Evidence of domicile** – documents proving the applicant’s domicile, including the number, date and place of issue of the domicile certificate.  
+
+These requirements are listed in the application form under section 13 of the Acts and Rules (p. 65)【Acts And Rules, p.65】.",,
+Q023,"What tax is deducted from a prepaid telephone card purchase if the amount exceeds Rs. 1,000?",20186291463931170Brochure_Collectionanddeductionoftaxatsource,51,yes,20186291463931170Brochure_Collectionanddeductionoftaxatsource p51 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p28 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p60 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p50 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p28,"The tax deducted on a prepaid telephone card purchase that exceeds Rs. 1,000 is **10 % of the amount exceeding Rs. 1,000** [20186291463931170Brochure_Collectionanddeductionoftaxatsource, p.51].",,
+Q024,When does a naturalization certificate become effective?,Acts And Rules,19,no,Acts And Rules p17 | Acts And Rules p9 | Acts And Rules p6 | Acts And Rules p4 | Acts And Rules p20,"The certificate of naturalisation becomes effective when the applicant takes the oath of allegiance within the time and in the manner prescribed by the Naturalization Act, 1926. This is stated in the certificate itself: “the Government hereby grants … this certificate of naturalisation and declares that taking the oath of allegiance within the time and in the matter prescribed by the said Act, the said A, B shall, subject to the provisions of the said Act, be deemed, when in Pakistan, to be a citizen of Pakistan” [Acts And Rules, p.20].",,
+Q025,What is the minimum period of ordinary residence required to apply for a certificate of domicile in Pakistan?,Acts And Rules,42,no,,"ERROR: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m90m2bdwefgt1grwk199bxb9` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4965, Requested 3446. Please try again in 3.0825s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",,
+Q026,What are the criteria for establishing new passport offices in Pakistan?,PassportRules-2021,3,no,PassportRules-2021 p4 | Passport Act 1974 p4 | PassportRules-2021 p8 | PassportRules-2021 p23 | Acts And Rules p56,I could not find this in the documents.,,
+Q027,When is a company considered resident for tax purposes in Pakistan?,20186291463931170Brochure_Collectionanddeductionoftaxatsource,71,no,20186291463931170Brochure_Collectionanddeductionoftaxatsource p22 | 20186291463739494BasicConceptsIncomeTax p5 | 20186291463739494BasicConceptsIncomeTax p6 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p24 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p5,"A company is considered resident for tax purposes in Pakistan if **any one** of the following conditions is met during the tax year:
+
+1. It is **incorporated or formed by or under any law in force in Pakistan**;  
+2. The **control and management of its affairs is situated wholly in Pakistan at any time** during the year;  
+3. It is a **Provincial Government or a Local Government in Pakistan**.  
+
+[20186291463739494BasicConceptsIncomeTax, p.6]",,
+Q028,What information and documents must I provide when applying for a Certificate of Citizenship if my citizenship is in doubt?,Acts And Rules,87,no,Acts And Rules p6 | Acts And Rules p47 | Acts And Rules p14 | Acts And Rules p42 | Acts And Rules p61,"To obtain a certificate of citizenship when there is doubt about your status, you must submit a **signed application in the prescribed form** (normally Form ‘A’ or Form ‘A‑I’ for citizenship‑by‑doubt cases) to an authorized officer in the district where you were born or where you currently reside.  
+
+The application must be:
+
+1. **Signed by you** – the applicant must sign the form.  
+   *[Acts And Rules, p.6]*  
+
+2. **Accompanied by a sworn affidavit** – you must provide an affidavit in which you verify that all statements in the application are true to the best of your knowledge and belief.  
+   *[Acts And Rules, p.6]*  
+
+3. **Attested by an authorized officer** – the officer who receives the application must attest the truth of the statements and may administer an oath or affirmation to you.  
+   *[Acts And Rules, p.47]*  
+
+4. **Supported by any evidence the Federal Government may require** – the Federal Government may request additional evidence (e.g., proof of identity, residence, birth certificate, or other documents) to satisfy its inquiry.  
+   *[Acts And Rules, p.6]*  
+
+5. **Submitted through the Provincial Government** – after the authorized officer’s attestation, the Provincial Government may recommend the application to the Federal Government, which then decides whether to issue the certificate.  
+   *[Acts And Rules, p.47]*  
+
+In short, you need to file a signed application in the correct form, provide a sworn affidavit, have it attested by an authorized officer, and supply any further documents the Federal Government asks for to resolve the doubt about your citizenship.","Acts And Rules, p.6; Acts And Rules, p.6; Acts And Rules, p.47; Acts And Rules, p.6; Acts And Rules, p.47",
+Q029,What documents must a fresh applicant bring to the practical driving test part-I?,GUIDE-FOR-PRACTICAL-DRIVING-TEST-P1-PII-Final,7,yes,GUIDE-FOR-PRACTICAL-DRIVING-TEST-P1-PII-Final p7 | GUIDE-FOR-PRACTICAL-DRIVING-TEST-P1-PII-Final p12 | GUIDE-FOR-PRACTICAL-DRIVING-TEST-P1-PII-Final p5 | GUIDE-FOR-PRACTICAL-DRIVING-TEST-P1-PII-Final p13 | GUIDE-FOR-PRACTICAL-DRIVING-TEST-P1-PII-Final p9,"A fresh applicant must bring the following documents to the practical driving test part‑I:
+
+- Valid Original CNIC  
+- Original Learner Permit issued by NH & MP  
+- Result of the Theoretical Test  
+- Prescribed copy of the Highway Code  
+
+[GUIDE‑FOR‑PRACTICAL‑DRIVING‑TEST‑P1‑PII‑Final, p.7]","GUIDE‑FOR‑PRACTICAL‑DRIVING‑TEST‑P1‑PII‑Final, p.7",
+Q030,"What information must be included on the application form for a certificate of naturalization under the Naturalization Act, 1926?",Acts And Rules,16,no,Acts And Rules p6 | Acts And Rules p17 | Acts And Rules p20 | Acts And Rules p47 | Acts And Rules p24,"The application form for a certificate of naturalisation under the Naturalisation Act, 1926 must contain the following information:
+
+1. **Personal particulars of the applicant** – name, date of birth, place of birth, and place of residence.  
+2. **Previous naturalisation applications** – whether the applicant has ever applied for a certificate of naturalisation under the British Nationality and Status of Aliens Act, 1914, the Indian Naturalisation Act, 1852, or the Naturalisation Act, 1926, and if so, the number and date of the Government’s order on such application.  
+3. **Revocation history** – whether any previously granted certificate has been revoked, and if so, the number and date of the revoking order.  
+4. **Inclusion of minor children** – if the applicant requests that any minor children be included in the certificate, the form must list for each child:  
+   * Full name  
+   * Date of birth  
+   * Place of birth  
+   * Place of residence on the date of application  
+   * Whether the child is under the applicant’s control on the date of application.  
+5. **Signature and administrative details** – the applicant’s signature, the station, and the date of submission.  
+
+These details are specified in the application form rules (see Acts and Rules, p. 17) and are required for the Government to assess the applicant’s eligibility under the Naturalisation Act, 1926.",,
+Q031,What is the validity period of the Foreign Exchange Remittance Card issued by the Overseas Pakistanis Foundation and the Taxpayer Privileges or Honor Card issued by the Federal Board of Revenue?,PassportRules-2021,26,yes,PassportRules-2021 p26 | Acts And Rules p80 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p15 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p13 | Acts And Rules p63,"The Foreign Exchange Remittance Card issued by the Overseas Pakistanis Foundation is valid for **five years**.  
+The Taxpayer Privileges or Honor Card issued by the Federal Board of Revenue is also valid for **five years**.  
+
+[PassportRules‑2021, p.26]","PassportRules‑2021, p.26",
+Q032,What is the tax amount for a new locally manufactured motor vehicle with an engine capacity of 1800cc?,20186291463931170Brochure_Collectionanddeductionoftaxatsource,43,yes,20186291463931170Brochure_Collectionanddeductionoftaxatsource p43 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p6 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p47 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p30 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p39,"The tax amount for a new locally manufactured motor vehicle with an engine capacity of 1800 cc is **Rs. 75,000** [20186291463931170Brochure_Collectionanddeductionoftaxatsource, p.43].",,
+Q033,When must a withholding agent submit the monthly statement of tax collected or deducted?,20186291463931170Brochure_Collectionanddeductionoftaxatsource,63,no,,"ERROR: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m90m2bdwefgt1grwk199bxb9` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4818, Requested 4323. Please try again in 8.5575s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",,
+Q034,Can I claim a deduction for an expense that was already deducted in a previous year?,20186291463739494BasicConceptsIncomeTax,10,yes,20186291463739494BasicConceptsIncomeTax p10 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p64 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p48 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p30 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p62,"No.  The rules expressly prohibit claiming a deduction twice for the same expenditure.  Any expenditure that was already deductible in a previous year cannot be deducted again in a later year, because “any expenditure deductible on the basis of being payable shall not be again deductible on the basis that it is paid or vice versa” [20186291463739494BasicConceptsIncomeTax, p.10].",,
+Q035,What is required to register a minor as a citizen of Pakistan?,Acts And Rules,55,yes,Acts And Rules p38 | Acts And Rules p39 | Acts And Rules p55 | Acts And Rules p48 | Acts And Rules p56,"To register a minor as a citizen of Pakistan, the following must be provided:
+
+1. **An application** made in the prescribed manner by a parent or guardian of the minor child of a Pakistani citizen.  
+   – The Federal Government may also register a minor on its own motion.  
+   – [Acts And Rules, p.38]  
+
+2. **A certificate of citizenship** (if any) of the parent or guardian, which must accompany the application.  
+   – [Acts And Rules, p.55]",,
+Q036,How long is the grace period for renewing an expired arms license?,36-arms-license-renewal-v5.8.2-r2,2,yes,36-arms-license-renewal-v5.8.2-r2 p4 | 36-arms-license-renewal-v5.8.2-r2 p2 | 36-arms-license-renewal-v5.8.2-r2 p5 | 36-arms-license-renewal-v5.8.2-r2 p7 | 36-arms-license-renewal-v5.8.2-r2 p3,"The grace period for renewing an expired arms license is **three months** after the expiry date, during which no penalty fee is applied. [36-arms-license-renewal-v5.8.2-r2, p.2]",,
+Q037,"What must a person produce to prove that its income is exempt from tax under the Income Tax Ordinance, 2001 or any other law?",20186291463931170Brochure_Collectionanddeductionoftaxatsource,12,no,20186291463931170Brochure_Collectionanddeductionoftaxatsource p64 | 20186291463739494BasicConceptsIncomeTax p5 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p75 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p9 | 20186291463739494BasicConceptsIncomeTax p7,"A person must produce a **certificate from the Commissioner** stating that the recipient’s income during the tax year is exempt from tax under the Income Tax Ordinance, 2001 (or any other applicable law) [20186291463931170Brochure_Collectionanddeductionoftaxatsource, p.9].",,
+Q038,What is the consequence of using unfair means during the driving test?,GUIDE-FOR-PRACTICAL-DRIVING-TEST-P1-PII-Final,16,yes,GUIDE-FOR-PRACTICAL-DRIVING-TEST-P1-PII-Final p11 | GUIDE-FOR-PRACTICAL-DRIVING-TEST-P1-PII-Final p5 | GUIDE-FOR-PRACTICAL-DRIVING-TEST-P1-PII-Final p10 | GUIDE-FOR-PRACTICAL-DRIVING-TEST-P1-PII-Final p16 | GUIDE-FOR-PRACTICAL-DRIVING-TEST-P1-PII-Final p15,"Using unfair means during the driving test will result in a straight disqualification, and legal and criminal proceedings will also be initiated against the person. [GUIDE‑FOR‑PRACTICAL‑DRIVING‑TEST‑P1‑PII‑Final, p.11] [GUIDE‑FOR‑PRACTICAL‑DRIVING‑TEST‑P1‑PII‑Final, p.16]","GUIDE‑FOR‑PRACTICAL‑DRIVING‑TEST‑P1‑PII‑Final, p.11; GUIDE‑FOR‑PRACTICAL‑DRIVING‑TEST‑P1‑PII‑Final, p.16",
+Q039,What are the grounds on which the Federal Government can revoke a naturalization certificate?,Acts And Rules,8,yes,Acts And Rules p9 | Acts And Rules p8 | Acts And Rules p17 | Acts And Rules p6 | Acts And Rules p11,"**Grounds for revocation of a naturalization certificate (as set out in the Acts and Rules)**  
+
+1. **Obtained by false representation, fraud or concealment of material circumstances, or the holder has shown disaffection or disloyalty to Pakistan** – the Federal Government may revoke the certificate by order in writing. [Acts And Rules, p.8]  
+
+2. **During any war in which Pakistan is engaged** the holder has:  
+   * unlawfully traded or communicated with the enemy, or with a subject of an enemy state, or  
+   * been engaged in or associated with any business that, to his knowledge, assists the enemy in that war. [Acts And Rules, p.8]  
+
+3. **Within five years of the grant** the holder has been sentenced by any court in Pakistan or in His Majesty’s dominions to:  
+   * transportation, penal servitude, or imprisonment for a term of not less than twelve months, or  
+   * a fine of not less than one thousand rupees. [Acts And Rules, p.8]  
+
+4. **The holder was not of good character at the date of the grant**. [Acts And Rules, p.8]  
+
+5. **Since the grant** the holder has been ordinarily resident outside Pakistan for at least seven years, except as:  
+   * a representative of a Pakistani citizen, firm, company or institution, or  
+   * in the service of a Pakistani government or armed forces, and has not maintained a substantial connection with Pakistan. [Acts And Rules, p.8]  
+
+6. **The holder remains, according to the law of a state at war with Pakistan, a subject of that state**. [Acts And Rules, p.8]  
+
+7. **The continuance of the certificate is not conducive to the public good**. [Acts And Rules, p.8]",,
+Q040,Will a person born in Pakistan automatically be a Pakistani citizen?,Acts And Rules,35,yes,Acts And Rules p38 | Acts And Rules p35 | Acts And Rules p65 | Acts And Rules p39 | Acts And Rules p64,"Yes.  According to the Pakistan Citizenship Act, every person born in Pakistan after the commencement of the Act is a citizen of Pakistan by birth.  However, this automatic citizenship does not apply if, at the time of the birth, the father has diplomatic immunity as an envoy of a foreign sovereign or is an enemy alien and the birth occurs in a place then under enemy occupation.  [Acts And Rules, p.35]",,
+Q041,"If tax has been deducted at source, do I still need to file a tax declaration?",20186291463739494BasicConceptsIncomeTax,9,no,20186291463931170Brochure_Collectionanddeductionoftaxatsource p48 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p62 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p64 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p64 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p30,I could not find this in the documents.,,
+Q042,Who bears the burden of proving that a statement made in a passport application is true?,Passport Act 1974,4,yes,Passport Act 1974 p3 | Acts And Rules p70 | Passport Act 1974 p4 | Acts And Rules p90 | Acts And Rules p72,"The burden of proving that a statement made in any document used for obtaining a passport is true lies on the person making the statement (i.e., the applicant)【Passport Act 1974, p.4】.",,
+Q043,What are the approved pension and investment funds listed in the tax schedule?,20186291463931170Brochure_Collectionanddeductionoftaxatsource,14,yes,20186291463931170Brochure_Collectionanddeductionoftaxatsource p68 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p14 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p40 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p12 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p71,"The tax schedule lists the following approved pension and investment funds:
+
+- Approved Pension Fund  
+- Approved Income Payment Plan  
+- Real Estate Investment Trust (REIT) Scheme  
+- Private Equity and Venture Capital Fund  
+- Recognized Provident Fund  
+- Approved Superannuation Fund  
+- Approved Gratuity Fund  
+
+[20186291463931170Brochure_Collectionanddeductionoftaxatsource, p.14]",,
+Q044,What is the tax deduction rate for transport services?,20186291463931170Brochure_Collectionanddeductionoftaxatsource,25,no,20186291463931170Brochure_Collectionanddeductionoftaxatsource p30 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p6 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p39 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p47 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p48,I could not find this in the documents.,,
+Q045,Is an offence punishable under sub-section (1) or sub-section (2) bailable?,Passport Act 1974,2,yes,Passport Act 1974 p2 | Passport Act 1974 p3 | Acts And Rules p63 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p52 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p65,"No. According to the Passport Act 1974, an offence punishable under sub‑section (1) or sub‑section (2) is **not bailable**【Passport Act 1974, p.2】.",,
+Q046,How does the validity period affect the license fee for a renewed license?,36-arms-license-renewal-v5.8.2-r2,7,no,,"ERROR: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m90m2bdwefgt1grwk199bxb9` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5748, Requested 3193. Please try again in 7.057499999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",,
+Q047,What information must be included on the Certificate of Collection or Deduction of Tax?,20186291463931170Brochure_Collectionanddeductionoftaxatsource,73,yes,20186291463931170Brochure_Collectionanddeductionoftaxatsource p62 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p64 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p28 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p73 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p48,"**Certificate of Collection or Deduction of Tax – Required Information**
+
+| Item | What must be shown on the certificate | Source |
+|------|---------------------------------------|--------|
+| **Serial & copy status** | Serial number and whether it is the original or duplicate | [20186291463931170Brochure_Collectionanddeductionoftaxatsource, p.73] |
+| **Date of issue** | Date the certificate is issued | [20186291463931170Brochure_Collectionanddeductionoftaxatsource, p.73] |
+| **Tax amount (figures & words)** | Certified sum of rupees collected/deducted (in figures and in words) | [20186291463931170Brochure_Collectionanddeductionoftaxatsource, p.73] |
+| **Recipient details** | Name and address of the person from whom tax was collected/deducted.  <br>• If an individual: full name and CNIC No. <br>• If an association/company: name, style, National Tax Number (NTN) | [20186291463931170Brochure_Collectionanddeductionoftaxatsource, p.73] |
+| **Period of collection/deduction** | Either the exact date of collection/deduction or the period (from‑to) covered | [20186291463931170Brochure_Collectionanddeductionoftaxatsource, p.73] |
+| **Section of ordinance** | Specify the section of the Income Tax Ordinance, 2001 under which the tax was collected/deducted | [20186291463931170Brochure_Collectionanddeductionoftaxatsource, p.73] |
+| **Nature of transaction** | Description of the nature of the transaction (e.g., salary, contract, service) | [20186291463931170Brochure_Collectionanddeductionoftaxatsource, p.73] |
+| **Particulars of contract/LC** | Details of the relevant contract, letter of credit, etc. | [20186291463931170Brochure_Collectionanddeductionoftaxatsource, p.73] |
+| **Gross amount** | Value/amount on which the tax was collected/deducted (in figures and words) | [20186291463931170Brochure_Collectionanddeductionoftaxatsource, p.73] |
+| **Deposit confirmation** | Statement that the tax has been deposited in the Federal Government account, with: <br>• Date of deposit <br>• Bank (SBP/NPB) branch/city <br>• Amount deposited <br>• Challan/CPR Treasury number <br>• Treasury No. | [20186291463931170Brochure_Collectionanddeductionoftaxatsource, p.73] |
+| **Collector/deducting agent details** | Name, address, signature, NTN (if any), designation, date, and seal of the person/office collecting or deducting the tax | [20186291463931170Brochure_Collectionanddeductionoftaxatsource, p.73] |
+| **Duplicate issuance** | Certificate must be issued in duplicate, serially numbered, and in the prescribed form (Annex‑I) | [20186291463931170Brochure_Collectionanddeductionoftaxatsource, p.62] |
+
+These elements together constitute the complete information that must appear on a Certificate of Collection or Deduction of Tax under the Income Tax Ordinance, 2001.",,
+Q048,What types of income are considered Pakistan source income?,20186291463739494BasicConceptsIncomeTax,6,yes,20186291463739494BasicConceptsIncomeTax p5 | 20186291463739494BasicConceptsIncomeTax p6 | 20186291463739494BasicConceptsIncomeTax p8 | 20186291463739494BasicConceptsIncomeTax p4 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p7,"Pakistan source income is any income that is earned from sources located in Pakistan.  The brochure lists several examples of such income:
+
+* **Salary earned in Pakistan** – “Salary paid by, or on behalf of, the Federal Government, a Provincial Government, or a local Government in Pakistan, wherever the employment is exercised” [20186291463739494BasicConceptsIncomeTax, p.6].  
+* **Dividends from resident companies** – “Dividend paid by resident company” [20186291463739494BasicConceptsIncomeTax, p.6].  
+* **Profit on debt paid by a resident person** – “Profit on debt paid by a resident person” [20186291463739494BasicConceptsIncomeTax, p.6].  
+* **Property or rental income from immovable property in Pakistan** – “Property or rental income from the lease of immovable property in Pakistan” [20186291463739494BasicConceptsIncomeTax, p.6].  
+* **Pension or annuity paid by a resident or permanent establishment of a non‑resident** – “Pension or annuity paid or payable by a resident or permanent establishment of a non‑resident” [20186291463739494BasicConceptsIncomeTax, p.6].  
+* **Agricultural income from land situated in Pakistan** – “Agricultural income is defined broadly to include direct and indirect income from land situated in Pakistan used for agriculture purposes” [20186291463739494BasicConceptsIncomeTax, p.8].
+
+These are the types of income that are considered Pakistan source income.",,
+Q049,Is a passport required for a Pakistani citizen to leave Pakistan?,Passport Act 1974,2,yes,Passport Act 1974 p2 | Passport Act 1974 p4 | PassportRules-2021 p9 | PassportRules-2021 p3 | PassportRules-2021 p8,"Yes.  The Passport Act 1974 expressly requires every Pakistani citizen to possess a passport in order to depart the country.  Section 3 states that “No citizen of Pakistan shall depart from Pakistan … unless he is in possession of a passport” [Passport Act 1974, p.2].","Passport Act 1974, p.2",
+Q050,"Has my naturalization certificate been revoked, and if so, what is the number and date of the order of the Government revoking it?",Acts And Rules,17,yes,Acts And Rules p17 | Acts And Rules p11 | Acts And Rules p9 | Acts And Rules p8 | Acts And Rules p4,I could not find this in the documents.,,
+Q051,"Which persons are exempt from deduction of tax at source under Section 153(1A) for services such as stitching, dying, printing, embroidery, washing, sizing, and weaving?",20186291463931170Brochure_Collectionanddeductionoftaxatsource,31,yes,20186291463931170Brochure_Collectionanddeductionoftaxatsource p31 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p39 | 20186291463739494BasicConceptsIncomeTax p7 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p26 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p64,"The following persons are exempt from deduction of tax at source under Section 153(1A) for services such as stitching, dying, printing, embroidery, washing, sizing and weaving:
+
+1. **Institutions of the Agha Khan Development Network (Pakistan)** listed in Schedule 1 of the Accord and Protocol dated 13 November 1994, executed between the Government of the Islamic Republic of Pakistan and the Agha Khan Development Network.  
+2. **Special purpose vehicle for the purpose of securitization**.  
+3. **Islamic Development Bank**.  
+4. **A person whose income is exempt from tax and who produces a certificate from the Commissioner of an exemption from deduction of tax**.  
+
+[20186291463931170Brochure_Collectionanddeductionoftaxatsource, p.31]",,
+Q052,Which calendar year is used to denote the tax year that ends on 30th June 2011?,20186291463739494BasicConceptsIncomeTax,6,yes,20186291463739494BasicConceptsIncomeTax p6 | 20186291463739494BasicConceptsIncomeTax p7 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p62 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p9 | 20186291463739494BasicConceptsIncomeTax p5,"The tax year that ends on 30 June 2011 is denoted by **calendar year 2011**【20186291463739494BasicConceptsIncomeTax, p.6】.",,
+Q053,"Under what conditions can a naturalised child renounce Pakistani citizenship according to the Naturalisation Act, 1926?",Acts And Rules,28,yes,Acts And Rules p4 | Acts And Rules p13 | Acts And Rules p9 | Acts And Rules p35 | Acts And Rules p28,"A naturalised child may renounce Pakistani citizenship only by making a **declaration of alienage** under the Naturalisation Act, 1926.  The Act requires that the declaration be made **within one year of the child attaining majority** and that the child:
+
+1. **Has acquired citizenship through naturalisation** – i.e., the child is the son or daughter of an alien who has been naturalised and has obtained the status of a citizen of Pakistan under subsection (2) of section 5 or subsection (2) of section 7 of the Act.  
+   [Acts And Rules, p.9]  
+
+2. **Is of full age and not under any disability** – the declaration must be signed by a person who is legally competent.  
+   [Acts And Rules, p.28]  
+
+3. **Submits the declaration in the prescribed form** – the declaration must be made in the manner prescribed by rules made under the Act, typically using Form ‘H’ (see rule 8).  
+   [Acts And Rules, p.28]  
+
+Thus, a naturalised child can renounce Pakistani citizenship only by filing a declaration of alienage within one year after reaching majority, provided the child has obtained citizenship by naturalisation, is of full age, not disabled, and follows the prescribed procedure.",,
+Q054,"What is the tax rate applied to the sale of a banking instrument if the amount exceeds Rs. 25,000 during a day?",20186291463931170Brochure_Collectionanddeductionoftaxatsource,42,yes,20186291463931170Brochure_Collectionanddeductionoftaxatsource p42 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p27 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p29 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p28 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p41,"The tax rate applied to the sale of a banking instrument when the amount exceeds Rs. 25,000 in a day is **0.3 %** of the instrument’s value or transfer amount [20186291463931170Brochure_Collectionanddeductionoftaxatsource, p.42].",,
+Q055,How many days must a person be present in Pakistan in a tax year to be considered a resident for tax purposes?,20186291463739494BasicConceptsIncomeTax,6,yes,20186291463739494BasicConceptsIncomeTax p6 | Acts And Rules p38 | Acts And Rules p75 | Acts And Rules p50 | Acts And Rules p82,"A person is considered a resident for tax purposes if they are present in Pakistan for a period of, or periods amounting in aggregate to, **183 days or more in the tax year**【20186291463739494BasicConceptsIncomeTax, p.6】.",,
+Q056,On which page can I find information about payment of dividend?,20186291463931170Brochure_Collectionanddeductionoftaxatsource,3,no,20186291463931170Brochure_Collectionanddeductionoftaxatsource p9 | 34-vehicle-digital-card-v5.8.4-r2 p5 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p69 | 20186291463739494BasicConceptsIncomeTax p9 | 20186291463739494BasicConceptsIncomeTax p8,"The information about payment of dividend can be found on page 9 of the brochure “Collection and Deduction of Tax at Source”【20186291463931170Brochure_Collectionanddeductionoftaxatsource, p.9】.",,
+Q057,What is the maximum number of persons that can be accommodated on a manual tax payment deposit slip (Challan)?,20186291463931170Brochure_Collectionanddeductionoftaxatsource,63,yes,20186291463931170Brochure_Collectionanddeductionoftaxatsource p63 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p62 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p55 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p41 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p41,"The manual tax payment deposit slip (Challan) can accommodate a maximum of ten persons. [20186291463931170Brochure_Collectionanddeductionoftaxatsource, p.63]",,
+Q058,"What rights, privileges, capacities, obligations, duties and liabilities does a naturalised person receive in Pakistan according to the Naturalisation Act, 1926?",Acts And Rules,18,yes,Acts And Rules p22 | Acts And Rules p76 | Acts And Rules p18 | Acts And Rules p13 | Acts And Rules p34,,,
+Q059,Which form must a person claiming citizenship under the proviso to section 7 of the Act apply in?,Acts And Rules,50,no,Acts And Rules p47 | Acts And Rules p54 | Acts And Rules p46 | Acts And Rules p36 | Acts And Rules p48,I could not find this in the documents.,,
+Q060,What grounds does the Federal Government have to deprive a Pakistani citizen of their citizenship?,Acts And Rules,40,yes,Acts And Rules p40 | Acts And Rules p59 | Acts And Rules p42 | Acts And Rules p41 | Acts And Rules p37,"The Federal Government may deprive a Pakistani citizen of citizenship on the following grounds (as set out in the Citizenship Act and its amendments):
+
+1. **Obtaining citizenship by fraud or false representation** – if the citizen obtained his certificate of domicile or certificate of naturalization under the Naturalization Act, 1926 by means of fraud, false representation or concealment of any material fact, or if his certificate of naturalization is revoked.  
+   *[Acts And Rules, p.40]*  
+
+2. **Disloyalty or disaffection to the Constitution** – if the citizen has shown himself by any act or speech to be disloyal or disaffected to the Constitution of Pakistan.  
+   *[Acts And Rules, p.40]*, *[Acts And Rules, p.59]*  
+
+3. **Unlawful conduct during a war** – if, during a war in which Pakistan is or has been engaged, the citizen unlawfully traded or communicated with the enemy, or engaged in or was associated with any business that, to his knowledge, was carried on in such a manner as to assist the enemy in that war.  
+   *[Acts And Rules, p.40]*, *[Acts And Rules, p.59]*  
+
+4. **Criminal sentence after naturalisation** – if, within five years of being naturalised, the citizen has been sentenced in any country to imprisonment for a term of not less than twelve months.  
+   *[Acts And Rules, p.40]*, *[Acts And Rules, p.59]*  
+
+5. **Long‑term residence abroad without registration** – if the citizen had been ordinarily resident in a country outside Pakistan for a continuous period of seven years (beginning not earlier than the commencement of the Act) and during that period has neither been in the service of any government in Pakistan or of an international organisation of which Pakistan is a member, nor registered annually in the prescribed manner at a Pakistan consulate or mission (or in a country where there is no consulate or mission).  
+   *[Acts And Rules, p.40]*  
+
+These provisions give the Federal Government the authority to issue an order depriving a citizen of Pakistani citizenship on any of the above grounds.",,
+Q061,What should I check during the vehicle inspection before the practical driving test?,GUIDE-FOR-PRACTICAL-DRIVING-TEST-P1-PII-Final,8,yes,GUIDE-FOR-PRACTICAL-DRIVING-TEST-P1-PII-Final p8 | GUIDE-FOR-PRACTICAL-DRIVING-TEST-P1-PII-Final p15 | GUIDE-FOR-PRACTICAL-DRIVING-TEST-P1-PII-Final p7 | GUIDE-FOR-PRACTICAL-DRIVING-TEST-P1-PII-Final p12 | GUIDE-FOR-PRACTICAL-DRIVING-TEST-P1-PII-Final p14,"During the vehicle inspection before the practical driving test you should check the following items:
+
+1. **Tyres** – ensure they are in proper condition.  
+2. **Spare tyre** – verify it is present and in good condition.  
+3. **Headlights, back lights and indicators** – confirm all are working properly.  
+4. **Engine oil level** – check via the oil gauge or dipstick.  
+5. **Fuel level** – make sure the vehicle has sufficient fuel.  
+
+These checks are required to be performed before the test begins【GUIDE‑FOR‑PRACTICAL‑DRIVING‑TEST‑P1‑PII‑Final, p.8】.",,
+Q062,How can I share my digital vehicle identification card?,34-vehicle-digital-card-v5.8.4-r2,7,yes,34-vehicle-digital-card-v5.8.4-r2 p7 | 34-vehicle-digital-card-v5.8.4-r2 p3 | 34-vehicle-digital-card-v5.8.4-r2 p2 | 34-vehicle-digital-card-v5.8.4-r2 p4 | 34-vehicle-digital-card-v5.8.4-r2 p6,"To share your digital vehicle identification card, open the card in the app and tap **Share Document**. From there you can choose the method you’d like to use to send the card (e.g., messaging, email, etc.) and then confirm the share. This option is available on the card’s front screen. [34-vehicle-digital-card-v5.8.4-r2, p.7]",,
+Q063,"What details are recorded in a certificate of domicile under the Pakistan Citizenship Act, 1951?",Acts And Rules,93,no,Acts And Rules p68 | Acts And Rules p36 | Acts And Rules p26 | Acts And Rules p54 | Acts And Rules p7,"The certificate of domicile issued under the Pakistan Citizenship Act, 1951 records the **number, date, and place of issue** of the certificate. [Acts And Rules, p.68]",,
+Q064,What qualifies a company as a resident for tax purposes in Pakistan?,20186291463739494BasicConceptsIncomeTax,5,yes,20186291463931170Brochure_Collectionanddeductionoftaxatsource p22 | 20186291463739494BasicConceptsIncomeTax p5 | 20186291463739494BasicConceptsIncomeTax p6 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p24 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p5,"A company is considered a resident for tax purposes in Pakistan if **any one** of the following conditions is met:
+
+1. It is incorporated or formed by or under any law in force in Pakistan.  
+2. The control and management of its affairs is situated wholly in Pakistan at any time during the tax year.  
+3. It is a provincial government or a local government in Pakistan.  
+
+[20186291463739494BasicConceptsIncomeTax, p.6]",,
+Q065,What documents must a person submit when applying for a certificate of citizenship under clause (b) of section 3 of the Act?,Acts And Rules,46,no,Acts And Rules p47 | Acts And Rules p6 | Acts And Rules p54 | Acts And Rules p98 | Acts And Rules p51,I could not find this in the documents.,,
+Q066,Is the passport fee refundable if I deposit it?,PassportRules-2021,6,yes,PassportRules-2021 p6 | PassportRules-2021 p7 | PassportRules-2021 p7 | PassportRules-2021 p5 | PassportRules-2021 p9,"No – once the passport fee has been deposited it is **not refundable**. The fee may, however, be used by the applicant for a subsequent passport application, subject to verification of the amount from a bank scroll or treasury [PassportRules-2021, p.6].",,
+Q067,"What does ""Fee for technical services"" mean?",20186291463931170Brochure_Collectionanddeductionoftaxatsource,69,yes,20186291463931170Brochure_Collectionanddeductionoftaxatsource p69 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p70 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p72 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p60 | 20186291463739494BasicConceptsIncomeTax p9,"""Fee for technical services"" means any consideration, whether periodical or lump sum, paid for the rendering of managerial, technical or consultancy services—including the services of technical or other personnel—**but it does not include** (a) consideration for services rendered in relation to a construction, assembly or similar project undertaken by the recipient, or (b) consideration that would be income of the recipient chargeable under the head “Salary” [20186291463931170Brochure_Collectionanddeductionoftaxatsource, p.69].",,
+Q068,Which details are displayed on the digital vehicle card?,34-vehicle-digital-card-v5.8.4-r2,6,yes,34-vehicle-digital-card-v5.8.4-r2 p7 | 34-vehicle-digital-card-v5.8.4-r2 p3 | 34-vehicle-digital-card-v5.8.4-r2 p6 | 34-vehicle-digital-card-v5.8.4-r2 p5 | 34-vehicle-digital-card-v5.8.4-r2 p2,"The digital vehicle card shows:
+
+* **Front side** – the purchaser’s and transferee’s details together with the vehicle’s registration number.  
+* **Back side** – the vehicle specifications, tax details, and a QR code.  
+* The card also indicates which Excise and Taxation Department issued it and records the purchaser’s CNIC, name and father’s name, the date of registration, and the transferee’s name, father’s name and CNIC.  
+
+[34‑vehicle‑digital‑card‑v5.8.4‑r2, p.7]  
+[34‑vehicle‑digital‑card‑v5.8.4‑r2, p.6]","34‑vehicle‑digital‑card‑v5.8.4‑r2, p.7; 34‑vehicle‑digital‑card‑v5.8.4‑r2, p.6",
+Q069,"If I was a citizen of Pakistan domiciled in East Pakistan before 16 December 1971 and now live abroad, am I still considered a citizen of Pakistan?",Acts And Rules,41,yes,Acts And Rules p41 | Acts And Rules p76 | Acts And Rules p80 | Acts And Rules p38 | Acts And Rules p37,"No.  According to the Pakistan Citizenship Act and its rules, a person who was a citizen of Pakistan and domiciled in East Pakistan before 16 December 1971, and who is now residing abroad, is **not automatically deemed a citizen**.  The law requires that such a person must apply to the Federal Government for a certificate of citizenship, and only upon receiving that certificate is he or she considered a citizen of Pakistan at the date of the certificate.  [Acts And Rules, p.41]",,
+Q070,"If I renounce my Pakistani citizenship, what happens to my minor children?",Acts And Rules,39,yes,Acts And Rules p39 | Acts And Rules p35 | Acts And Rules p55 | Acts And Rules p9 | Acts And Rules p10,"If you renounce your Pakistani citizenship, the effect on your minor children depends on where they are living:
+
+* **Children living outside Pakistan** – They automatically cease to be Pakistani citizens when you renounce. However, once they reach the age of 21, they may submit a declaration to resume Pakistani citizenship, and upon that declaration they will again become citizens.  
+* **Children living inside Pakistan** – They remain Pakistani citizens even if you renounce.  
+
+This is set out in the Act’s provisions on renunciation of citizenship: “Where a male person ceases to be a citizen of Pakistan under sub‑section (1) — (a) every such minor child of that person as is residing outside Pakistan shall thereupon cease to be a citizen of Pakistan … (b) every such minor child of that person as is residing in Pakistan shall continue to be a citizen of Pakistan” [Acts And Rules, p.39].",,
+Q071,Is a sale of fresh milk by a farmer to a company with turnover above Rs. 50 million subject to tax at source?,20186291463931170Brochure_Collectionanddeductionoftaxatsource,28,yes,20186291463931170Brochure_Collectionanddeductionoftaxatsource p28 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p61 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p29 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p25 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p27,"Yes. According to the brochure, the sale of agricultural produce **including fresh milk** by a grower/producer to a company (or association of persons) whose turnover is Rs 50 000 000 or more is listed as a taxable transaction for deduction of tax at source.  
+
+[20186291463931170Brochure_Collectionanddeductionoftaxatsource, p.28]",,
+Q072,When can a child who has naturalized rights declare alienage?,Acts And Rules,9,no,,"ERROR: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m90m2bdwefgt1grwk199bxb9` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4953, Requested 3480. Please try again in 3.2475s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",,
+Q073,"When was the Passports Act, 1974 enacted?",Passport Act 1974,1,yes,Passport Act 1974 p1 | PassportRules-2021 p1 | Passport Act 1974 p5 | PassportRules-2021 p12 | Passport Act 1974 p4,"The Passports Act, 1974 was enacted on **11 March 1974**【Passport Act 1974, p.1】.",,
+Q074,Who is responsible for paying salary?,20186291463931170Brochure_Collectionanddeductionoftaxatsource,67,no,20186291463931170Brochure_Collectionanddeductionoftaxatsource p69 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p75 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p71 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p72 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p14,"The responsibility for paying salary lies with the **Employer** – any person who engages and remunerates an employee.  
+[20186291463931170Brochure_Collectionanddeductionoftaxatsource, p.69]",,
+Q075,Are Hajj Group Operators required to deduct tax at source under Section 152(1AAA) for payments to non-resident media persons?,20186291463931170Brochure_Collectionanddeductionoftaxatsource,21,yes,20186291463931170Brochure_Collectionanddeductionoftaxatsource p21 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p23 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p39 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p30 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p18,"No.  Under Section 152(1AAA) the brochure lists Hajj Group Operators as a person “not obliged to deduct tax at source” for payments to non‑resident media persons, provided the tax has already been paid at the prescribed rates for Hajj operations (Rs 3,500 per Hajji for 2013 and Rs 5,000 per Hajji for 2014) [20186291463931170Brochure_Collectionanddeductionoftaxatsource, p.21].",,
+Q076,What forms are available for Income Tax?,20186291463739494BasicConceptsIncomeTax,11,yes,20186291463739494BasicConceptsIncomeTax p3 | 20186291463739494BasicConceptsIncomeTax p8 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p76 | 20186291463739494BasicConceptsIncomeTax p11 | 20186291463739494BasicConceptsIncomeTax p7,"The Income Tax section lists the following forms that are available for taxpayers:
+
+- **Registration form**  
+- **Return forms**  
+- **Withholding tax statements**  
+- **Tax deposit form**  
+
+These are the forms specifically mentioned in the brochure for Income Tax [20186291463739494BasicConceptsIncomeTax, p.11] and [20186291463739494BasicConceptsIncomeTax, p.8].",,
+Q077,What is a 'Co-operative society' according to the ordinance?,20186291463931170Brochure_Collectionanddeductionoftaxatsource,68,yes,20186291463931170Brochure_Collectionanddeductionoftaxatsource p68 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p70 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p69 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p52 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p55,"A “Co‑operative society” is defined as a co‑operative society that is registered under the Co‑operative Societies Act, 1925 (VII of 1925) or under any other law that is currently in force in Pakistan for the registration of co‑operative societies. [20186291463931170Brochure_Collectionanddeductionoftaxatsource, p.68]",,
+Q078,Can a Pakistani citizen hold both an ordinary and an official passport at the same time?,PassportRules-2021,9,yes,PassportRules-2021 p9 | Passport Act 1974 p4 | PassportRules-2021 p8 | Passport Act 1974 p2 | PassportRules-2021 p5,"Yes. According to the Passport Rules 2021, a person may be allowed to hold two types of passport at one time – an ordinary passport and an official passport simultaneously. The fact of holding both passports may be indicated by making cross‑entries on both passports. [PassportRules‑2021, p.9]","PassportRules‑2021, p.9",
+Q079,Which entity is covered under Clause (38C) of Part IV of 2nd Schedule?,20186291463931170Brochure_Collectionanddeductionoftaxatsource,16,no,Acts And Rules p63 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p9 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p25 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p74 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p75,I could not find this in the documents.,,
+Q080,Where can I send my comments or suggestions about this brochure?,20186291463739494BasicConceptsIncomeTax,4,no,20186291463931170Brochure_Collectionanddeductionoftaxatsource p76 | 20186291463739494BasicConceptsIncomeTax p3 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p65 | 29-family-composition-v5.8.2-r2 p2 | 20186291463931170Brochure_Collectionanddeductionoftaxatsource p36,"You can send your comments or suggestions to the Federal Board of Revenue (FBR) by contacting their helpline.  
+- **Email:** helpline@fbr.gov.pk  
+- **Telephone (National):** 051‑111‑772‑772  
+- **Telephone (International):** 0092‑051‑111‑772‑772  
+
+You may also visit the FBR website at www.fbr.gov.pk for further assistance.  
+[20186291463739494BasicConceptsIncomeTax, p.3]",,
