@@ -1,0 +1,90 @@
+# Professional dual light/dark theme for AI Voice RAG Assistant
+# Settings appearance toggle stays available with high-contrast slate & indigo palettes.
+
+[theme]
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "8px"
+buttonRadius = "8px"
+font = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@600;700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+baseFontSize = 14
+baseFontWeight = 400
+codeFontSize = "0.875rem"
+codeFontWeight = 400
+headingFontSizes = ["32px", "22px", "18px", "15px", "14px", "12px"]
+headingFontWeights = [700, 600, 600, 600, 500, 500]
+linkUnderline = false
+paddingTop = "1.5rem"
+paddingBottom = "2.5rem"
+
+[theme.sidebar]
+paddingTop = "1.25rem"
+paddingBottom = "1.5rem"
+
+[theme.light]
+primaryColor = "#4F46E5"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F8FAFC"
+codeBackgroundColor = "#F1F5F9"
+textColor = "#0F172A"
+linkColor = "#4338CA"
+borderColor = "#E2E8F0"
+codeTextColor = "#0F172A"
+grayColor = "#64748B"
+blueColor = "#2563EB"
+greenColor = "#16A34A"
+redColor = "#DC2626"
+yellowColor = "#CA8A04"
+orangeColor = "#EA580C"
+violetColor = "#7C3AED"
+chartCategoricalColors = ["#4F46E5", "#0EA5E9", "#10B981", "#F59E0B", "#EC4899", "#8B5CF6", "#64748B"]
+dataframeBorderColor = "#E2E8F0"
+dataframeHeaderBackgroundColor = "#F8FAFC"
+dataframeHeaderTextColor = "#0F172A"
+
+[theme.light.sidebar]
+backgroundColor = "#F8FAFC"
+secondaryBackgroundColor = "#F1F5F9"
+codeBackgroundColor = "#E2E8F0"
+codeTextColor = "#0F172A"
+textColor = "#0F172A"
+borderColor = "#E2E8F0"
+primaryColor = "#4F46E5"
+linkColor = "#4338CA"
+dataframeBorderColor = "#E2E8F0"
+dataframeHeaderBackgroundColor = "#F1F5F9"
+
+[theme.dark]
+primaryColor = "#5B5BD6"
+backgroundColor = "#0B0F19"
+secondaryBackgroundColor = "#141B2D"
+codeBackgroundColor = "#1E293B"
+textColor = "#F1F5F9"
+linkColor = "#A5B4FC"
+borderColor = "#243047"
+codeTextColor = "#E2E8F0"
+grayColor = "#94A3B8"
+blueColor = "#60A5FA"
+greenColor = "#4ADE80"
+redColor = "#F87171"
+yellowColor = "#FACC15"
+orangeColor = "#FB923C"
+violetColor = "#A78BFA"
+chartCategoricalColors = ["#818CF8", "#38BDF8", "#34D399", "#FBBF24", "#F472B6", "#A78BFA", "#94A3B8"]
+dataframeBorderColor = "#243047"
+dataframeHeaderBackgroundColor = "#141B2D"
+dataframeHeaderTextColor = "#F1F5F9"
+
+[theme.dark.sidebar]
+backgroundColor = "#070A12"
+secondaryBackgroundColor = "#111827"
+codeBackgroundColor = "#1E293B"
+codeTextColor = "#E2E8F0"
+textColor = "#F1F5F9"
+borderColor = "#1E293B"
+primaryColor = "#5B5BD6"
+linkColor = "#A5B4FC"
+dataframeBorderColor = "#1E293B"
+dataframeHeaderBackgroundColor = "#111827"
