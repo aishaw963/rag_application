@@ -6,6 +6,7 @@ import uuid
 from pathlib import Path
 
 import chromadb
+import pandas as pd
 from pypdf import PdfReader
 import streamlit as st
 
@@ -32,12 +33,36 @@ from src.generation import (
 from src.ingestion import chunk_text
 from src.retrieval import model as embed_model
 
+EVAL_FILE = Path("data/eval/eval_final.csv")
+ABSTENTION_TEXT = "i could not find this in the documents"
+
 
 @st.cache_resource
 def load_whisper_model():
     import whisper
 
     return whisper.load_model("base")
+
+
+def load_eval_summary() -> dict | None:
+    if not EVAL_FILE.exists():
+        return None
+    try:
+        df = pd.read_csv(EVAL_FILE)
+        total = len(df)
+        if total == 0:
+            return None
+        hit_count = (df["retrieval_hit"].astype(str).str.strip().str.lower() == "yes").sum()
+        acc_count = (df["answer_correct"].astype(str).str.strip().str.lower() == "yes").sum()
+        return {
+            "total": total,
+            "hits": int(hit_count),
+            "hit_rate": hit_count / total * 100,
+            "correct": int(acc_count),
+            "accuracy": acc_count / total * 100,
+        }
+    except Exception:
+        return None
 
 
 def get_session_chroma_client() -> chromadb.ClientAPI:
@@ -152,99 +177,143 @@ def answer_from_collection(question: str, col_name: str, k: int) -> dict:
     }
 
 
-st.title("AI voice RAG assistant", icon=":material/mic:")
-st.caption(
-    "Ask a question by voice or text. Answers come only from your documents, and every claim shows its source."
-)
-
-with st.sidebar:
-    st.header("About", icon=":material/info:")
-    st.write(f"Model: `{MODEL}`")
-    k = st.slider("Passages to retrieve", 3, 10, 5)
-    st.caption("Answers are checked against the retrieved passages.")
-    sidebar_source = st.empty()
-
 active_collection: str | None = None
 voice_triggered = False
+voice_transcript = ""
 
-with st.container(border=True):
-    question = st.text_input(
-        "Ask a question about your documents",
-        placeholder="Type your question here...",
-        icon=":material/search:",
-    )
+with st.sidebar:
+    st.subheader("Document & voice", icon=":material/tune:")
 
-    col_upload, col_voice = st.columns(2)
-    with col_upload:
-        with st.container(border=True, height="stretch"):
-            uploaded = st.file_uploader(
-                "Upload a document",
-                type=["pdf"],
-                help="Upload a PDF to query it in its own session collection",
+    with st.container(border=True):
+        uploaded = st.file_uploader(
+            ":material/upload_file: Upload a PDF",
+            type=["pdf"],
+            help="Upload a PDF to query it in its own session collection",
+        )
+        if uploaded is not None:
+            try:
+                with st.spinner("Indexing uploaded PDF..."):
+                    active_collection, chunk_count = index_uploaded_pdf(
+                        uploaded.name, uploaded.getvalue()
+                    )
+                if active_collection:
+                    st.success(
+                        f"Indexed: {uploaded.name} ({chunk_count} chunks)",
+                        icon=":material/check_circle:",
+                    )
+                else:
+                    st.warning(
+                        "No extractable text found in this PDF.",
+                        icon=":material/warning:",
+                    )
+            except Exception as e:
+                st.error(f"Could not process PDF: {e}", icon=":material/error:")
+        else:
+            clear_uploaded_collection()
+
+    with st.container(border=True):
+        audio = st.audio_input("Ask by voice")
+        if audio is not None:
+            audio_bytes = audio.getvalue()
+            audio_hash = hashlib.sha256(audio_bytes).hexdigest()
+            if st.session_state.get("last_audio_hash") != audio_hash:
+                with st.spinner("Transcribing audio..."):
+                    whisper_model = load_whisper_model()
+                    tmp_path = None
+                    try:
+                        with tempfile.NamedTemporaryFile(
+                            suffix=".wav", delete=False
+                        ) as tmp:
+                            tmp.write(audio_bytes)
+                            tmp_path = tmp.name
+                        result = whisper_model.transcribe(tmp_path)
+                        transcript = (result.get("text") or "").strip()
+                    finally:
+                        if tmp_path and os.path.exists(tmp_path):
+                            os.remove(tmp_path)
+                st.session_state["last_audio_hash"] = audio_hash
+                st.session_state["last_voice_question"] = transcript
+                voice_triggered = bool(transcript)
+            voice_transcript = st.session_state.get("last_voice_question", "")
+            if voice_transcript:
+                st.caption(f"Transcript: {voice_transcript}")
+        else:
+            st.session_state.pop("last_audio_hash", None)
+            st.session_state.pop("last_voice_question", None)
+
+    k = st.slider("Passages to retrieve", 3, 10, 5)
+    st.caption(f"Model: `{MODEL}`")
+
+    with st.container(border=True):
+        st.markdown("**:material/help: How to use**")
+        st.markdown(
+            "1. Query the built-in corpus or upload a PDF above.\n"
+            "2. Type a question or record one with the mic.\n"
+            "3. Review the cited document and page beneath each answer."
+        )
+
+    with st.container(border=True):
+        st.markdown("**:material/analytics: Evaluation summary**")
+        eval_summary = load_eval_summary()
+        if eval_summary is not None:
+            m1, m2 = st.columns(2)
+            with m1:
+                st.metric("Hit rate", f"{eval_summary['hit_rate']:.1f}%")
+            with m2:
+                st.metric("Accuracy", f"{eval_summary['accuracy']:.1f}%")
+            st.caption(
+                f"k=5 · {eval_summary['total']} questions · "
+                f"{eval_summary['hits']} hits · {eval_summary['correct']} correct"
             )
-            if uploaded is not None:
-                try:
-                    with st.spinner("Indexing uploaded PDF..."):
-                        active_collection, chunk_count = index_uploaded_pdf(
-                            uploaded.name, uploaded.getvalue()
-                        )
-                    if active_collection:
-                        st.success(
-                            f"Indexed: {uploaded.name} ({chunk_count} chunks)",
-                            icon=":material/check_circle:",
-                        )
-                    else:
-                        st.warning(
-                            "No extractable text found in this PDF.",
-                            icon=":material/warning:",
-                        )
-                except Exception as e:
-                    st.error(f"Could not process PDF: {e}", icon=":material/error:")
-            else:
-                clear_uploaded_collection()
+        else:
+            st.caption("No evaluation results found yet (`data/eval/eval_final.csv`).")
 
-    with col_voice:
-        with st.container(border=True, height="stretch"):
-            audio = st.audio_input("Ask by voice")
-            if audio is not None:
-                audio_bytes = audio.getvalue()
-                audio_hash = hashlib.sha256(audio_bytes).hexdigest()
-                if st.session_state.get("last_audio_hash") != audio_hash:
-                    with st.spinner("Transcribing audio..."):
-                        whisper_model = load_whisper_model()
-                        tmp_path = None
-                        try:
-                            with tempfile.NamedTemporaryFile(
-                                suffix=".wav", delete=False
-                            ) as tmp:
-                                tmp.write(audio_bytes)
-                                tmp_path = tmp.name
-                            result = whisper_model.transcribe(tmp_path)
-                            transcript = (result.get("text") or "").strip()
-                        finally:
-                            if tmp_path and os.path.exists(tmp_path):
-                                os.remove(tmp_path)
-                    st.session_state["last_audio_hash"] = audio_hash
-                    st.session_state["last_voice_question"] = transcript
-                    voice_triggered = bool(transcript)
-                question = st.session_state.get("last_voice_question", "")
-                st.write("You asked:", question)
-            else:
-                st.session_state.pop("last_audio_hash", None)
-                st.session_state.pop("last_voice_question", None)
+# Styled header
+with st.container(border=True):
+    header_left, header_right = st.columns([4, 1], vertical_alignment="center")
+    with header_left:
+        st.title("AI voice RAG assistant", icon=":material/mic:")
+        st.caption(
+            "Grounded document Q&A by voice or text, with verified page-level citations and safe abstention."
+        )
+    with header_right:
+        if active_collection is not None:
+            st.badge(
+                f"PDF: {st.session_state['upload_pdf_name']}",
+                icon=":material/description:",
+                color="violet",
+            )
+        else:
+            st.badge(
+                "Fixed corpus",
+                icon=":material/library_books:",
+                color="blue",
+            )
 
-    ask_clicked = st.button("Ask", type="primary", icon=":material/auto_awesome:")
+# Query bar
+with st.container(border=True):
+    q_col, btn_col = st.columns([5, 1], vertical_alignment="bottom")
+    with q_col:
+        question = st.text_input(
+            "Ask a question about your documents",
+            placeholder="e.g., What conditions must a trading house meet for exemption?",
+            icon=":material/search:",
+        )
+    with btn_col:
+        ask_clicked = st.button(
+            "Ask",
+            type="primary",
+            icon=":material/auto_awesome:",
+            width="stretch",
+        )
 
-if active_collection is not None:
-    sidebar_source.caption(
-        f"Active source: `{st.session_state['upload_pdf_name']}` "
-        f"({st.session_state.get('upload_chunk_count', 0)} chunks)"
-    )
-else:
-    sidebar_source.caption("Active source: fixed document corpus")
+    if voice_transcript:
+        question = voice_transcript
+        st.caption(f":material/mic: **You asked:** {question}")
 
+# Answer flow
 if (ask_clicked or voice_triggered) and question.strip():
-    with st.spinner("Searching and answering..."):
+    with st.spinner("Searching documents and generating answer..."):
         try:
             if active_collection is not None:
                 out = answer_from_collection(question.strip(), active_collection, k=k)
@@ -254,22 +323,47 @@ if (ask_clicked or voice_triggered) and question.strip():
             st.error(f"Something went wrong: {e}", icon=":material/error:")
             st.stop()
 
+    answer_text = (out.get("answer") or "").strip()
+    is_abstained = ABSTENTION_TEXT in answer_text.lower()
+
     with st.container(border=True):
         st.subheader("Answer", icon=":material/auto_awesome:")
-        st.write(out["answer"])
+        if is_abstained:
+            st.warning(
+                "The retrieved passages do not contain enough information to answer this question.",
+                icon=":material/search_off:",
+                title="Not found in the documents",
+            )
+        else:
+            st.markdown(answer_text)
 
-    if out["citations_flagged"]:
-        st.warning(
-            "These citations were not found in the retrieved passages: "
-            + ", ".join(out["citations_flagged"]),
-            icon=":material/warning:",
-            title="Unverified citations",
-        )
+        if out.get("citations_flagged"):
+            st.warning(
+                "These citations were not found in the retrieved passages: "
+                + ", ".join(out["citations_flagged"]),
+                icon=":material/warning:",
+                title="Unverified citations",
+            )
+
+        # Deduplicated document + page citations
+        seen_citations: list[tuple[str, int]] = []
+        for c in out.get("chunks", []):
+            key = (str(c["title"]), int(c["page"]))
+            if key not in seen_citations:
+                seen_citations.append(key)
+
+        if seen_citations and not is_abstained:
+            st.caption("Citations (document + page)")
+            citation_line = "  ".join(
+                f":blue-badge[{title} · p.{page}]" for title, page in seen_citations
+            )
+            st.markdown(citation_line)
 
     st.subheader("Sources", icon=":material/menu_book:")
-    for c in out["chunks"]:
-        with st.expander(
-            f"{c['title']} - page {c['page']} (score {c['score']})",
-            icon=":material/description:",
-        ):
-            st.write(c["text"])
+    for c in out.get("chunks", []):
+        with st.container(border=True):
+            with st.expander(
+                f"{c['title']} — page {c['page']} (score {c['score']})",
+                icon=":material/description:",
+            ):
+                st.write(c["text"])
