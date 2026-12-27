@@ -57,9 +57,9 @@ def load_eval_summary() -> dict | None:
         return {
             "total": total,
             "hits": int(hit_count),
-            "hit_rate": hit_count / total * 100,
+            "hit_rate": (hit_count * 100) / total,
             "correct": int(acc_count),
-            "accuracy": acc_count / total * 100,
+            "accuracy": (acc_count * 100) / total,
         }
     except Exception:
         return None
