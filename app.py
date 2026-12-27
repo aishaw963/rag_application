@@ -1,3 +1,5 @@
+import csv
+from datetime import datetime, timezone
 import hashlib
 import io
 import os
@@ -11,8 +13,8 @@ from pypdf import PdfReader
 import streamlit as st
 
 st.set_page_config(
-    page_title="AI voice RAG assistant",
-    page_icon=":material/mic:",
+    page_title="Pakistan Tax & Rules Assistant",
+    page_icon=":material/gavel:",
     layout="wide",
 )
 
@@ -33,8 +35,41 @@ from src.generation import (
 from src.ingestion import chunk_text
 from src.retrieval import model as embed_model
 
-EVAL_FILE = Path("data/eval/eval_final.csv")
+DATA_DIR = Path("data")
+EVAL_FILE = DATA_DIR / "eval" / "eval_final.csv"
+FEEDBACK_FILE = DATA_DIR / "feedback.csv"
 ABSTENTION_TEXT = "i could not find this in the documents"
+
+EXAMPLE_QUESTIONS = [
+    "What is the rate of tax deducted at source on profit on debt from securities issued by the Federal Government?",
+    "Is income from the sale of trees exempt from tax for a grower in Pakistan?",
+    "If my spouse declares alienage, will I lose my Pakistani citizenship?",
+    "What happens if I don't use my indicators during the practical driving test?",
+]
+
+# Subtle spacing and card-style polish on top of .streamlit/config.toml theme tokens
+st.html(
+    """
+    <style>
+    .st-key-header_card {
+        padding-bottom: 0.25rem;
+    }
+    .app-footer {
+        margin-top: 1.5rem;
+        padding-top: 0.75rem;
+        border-top: 1px solid rgba(128, 128, 128, 0.2);
+        font-size: 0.8rem;
+        opacity: 0.75;
+        text-align: center;
+    }
+    .st-key-eval_card [data-testid="stMetric"] {
+        padding: 0.55rem 0.75rem;
+        border-radius: 8px;
+        border: 1px solid rgba(128, 128, 128, 0.22);
+    }
+    </style>
+    """
+)
 
 
 @st.cache_resource
@@ -42,6 +77,12 @@ def load_whisper_model():
     import whisper
 
     return whisper.load_model("base")
+
+
+def list_corpus_documents() -> list[str]:
+    if not DATA_DIR.exists():
+        return []
+    return sorted(p.name for p in DATA_DIR.glob("*.pdf"))
 
 
 def load_eval_summary() -> dict | None:
@@ -52,17 +93,52 @@ def load_eval_summary() -> dict | None:
         total = len(df)
         if total == 0:
             return None
-        hit_count = (df["retrieval_hit"].astype(str).str.strip().str.lower() == "yes").sum()
-        acc_count = (df["answer_correct"].astype(str).str.strip().str.lower() == "yes").sum()
+        hit_count = int(
+            (df["retrieval_hit"].astype(str).str.strip().str.lower() == "yes").sum()
+        )
+        acc_count = int(
+            (df["answer_correct"].astype(str).str.strip().str.lower() == "yes").sum()
+        )
         return {
             "total": total,
-            "hits": int(hit_count),
+            "hits": hit_count,
             "hit_rate": (hit_count * 100) / total,
-            "correct": int(acc_count),
+            "correct": acc_count,
             "accuracy": (acc_count * 100) / total,
         }
     except Exception:
         return None
+
+
+def log_feedback(msg_id: str) -> None:
+    raw = st.session_state.get(f"feedback_{msg_id}")
+    if raw is None:
+        return
+    rating = "up" if raw == 1 else "down"
+    msg = next(
+        (m for m in st.session_state.get("messages", []) if m.get("id") == msg_id),
+        None,
+    )
+    if msg is None:
+        return
+    FEEDBACK_FILE.parent.mkdir(parents=True, exist_ok=True)
+    write_header = not FEEDBACK_FILE.exists()
+    with FEEDBACK_FILE.open("a", newline="", encoding="utf-8") as f:
+        writer = csv.writer(f)
+        if write_header:
+            writer.writerow(
+                ["timestamp", "message_id", "question", "answer", "rating", "source_mode"]
+            )
+        writer.writerow(
+            [
+                datetime.now(timezone.utc).isoformat(),
+                msg_id,
+                msg.get("question", ""),
+                msg.get("content", ""),
+                rating,
+                msg.get("source_mode", "fixed_corpus"),
+            ]
+        )
 
 
 def get_session_chroma_client() -> chromadb.ClientAPI:
@@ -177,16 +253,62 @@ def answer_from_collection(question: str, col_name: str, k: int) -> dict:
     }
 
 
+def render_assistant_message(msg: dict) -> None:
+    if msg.get("abstained"):
+        st.info(
+            "I could not find this in the documents. Try rephrasing with more specific "
+            "keywords, section numbers, or upload a relevant PDF in the sidebar.",
+            icon=":material/search_off:",
+        )
+    else:
+        st.markdown(msg["content"])
+
+    if msg.get("citations_flagged"):
+        st.warning(
+            "These citations were not found in the retrieved passages: "
+            + ", ".join(msg["citations_flagged"]),
+            icon=":material/warning:",
+            title="Unverified citations",
+        )
+
+    chunks = msg.get("chunks") or []
+    if chunks:
+        st.markdown("**Sources**")
+        for c in chunks:
+            with st.expander(
+                f"{c['title']} — page {c['page']} (score {c['score']})",
+                icon=":material/description:",
+            ):
+                st.write(c["text"])
+
+    st.feedback(
+        "thumbs",
+        key=f"feedback_{msg['id']}",
+        on_change=log_feedback,
+        args=(msg["id"],),
+    )
+
+
+if "messages" not in st.session_state:
+    st.session_state.messages = []
+
 active_collection: str | None = None
-voice_triggered = False
-voice_transcript = ""
+voice_prompt: str | None = None
 
 with st.sidebar:
-    st.subheader("Document & voice", icon=":material/tune:")
+    st.header("Assistant controls", icon=":material/tune:")
+
+    with st.container(border=True):
+        st.markdown("**:material/info: How it works**")
+        st.caption(
+            "Retrieves the top matching passages from official documents using "
+            "ChromaDB and `all-MiniLM-L6-v2` embeddings, then generates a cited "
+            "answer with `openai/gpt-oss-20b`. Abstains when confidence is too low."
+        )
 
     with st.container(border=True):
         uploaded = st.file_uploader(
-            ":material/upload_file: Upload a PDF",
+            ":material/upload_file: Upload a PDF (optional)",
             type=["pdf"],
             help="Upload a PDF to query it in its own session collection",
         )
@@ -233,50 +355,64 @@ with st.sidebar:
                             os.remove(tmp_path)
                 st.session_state["last_audio_hash"] = audio_hash
                 st.session_state["last_voice_question"] = transcript
-                voice_triggered = bool(transcript)
-            voice_transcript = st.session_state.get("last_voice_question", "")
-            if voice_transcript:
-                st.caption(f"Transcript: {voice_transcript}")
+                if transcript:
+                    voice_prompt = transcript
+            if st.session_state.get("last_voice_question"):
+                st.caption(f"Transcript: {st.session_state['last_voice_question']}")
         else:
             st.session_state.pop("last_audio_hash", None)
             st.session_state.pop("last_voice_question", None)
 
     k = st.slider("Passages to retrieve", 3, 10, 5)
-    st.caption(f"Model: `{MODEL}`")
 
-    with st.container(border=True):
-        st.markdown("**:material/help: How to use**")
-        st.markdown(
-            "1. Query the built-in corpus or upload a PDF above.\n"
-            "2. Type a question or record one with the mic.\n"
-            "3. Review the cited document and page beneath each answer."
-        )
+    with st.expander("Source documents", icon=":material/library_books:"):
+        corpus_docs = list_corpus_documents()
+        if corpus_docs:
+            for name in corpus_docs:
+                st.caption(f"• {name}")
+        else:
+            st.caption("No PDFs found in `data/`.")
 
-    with st.container(border=True):
-        st.markdown("**:material/analytics: Evaluation summary**")
+    if st.button("Clear chat", icon=":material/delete:", width="stretch"):
+        st.session_state.messages = []
+        st.rerun()
+
+    with st.container(border=True, key="eval_card"):
+        st.markdown("**:material/analytics: Evaluation**")
         eval_summary = load_eval_summary()
         if eval_summary is not None:
-            m1, m2 = st.columns(2)
-            with m1:
-                st.metric("Hit rate", f"{eval_summary['hit_rate']:.1f}%")
-            with m2:
-                st.metric("Accuracy", f"{eval_summary['accuracy']:.1f}%")
-            st.caption(
-                f"k=5 · {eval_summary['total']} questions · "
-                f"{eval_summary['hits']} hits · {eval_summary['correct']} correct"
+            st.metric(
+                "Retrieval hit rate",
+                f"{eval_summary['hit_rate']:.1f}%",
+                delta=f"{eval_summary['hits']}/{eval_summary['total']} hits",
+                delta_color="off",
+                width="stretch",
             )
+            st.metric(
+                "Answer accuracy",
+                f"{eval_summary['accuracy']:.1f}%",
+                delta=f"{eval_summary['correct']}/{eval_summary['total']} correct",
+                delta_color="off",
+                width="stretch",
+            )
+            st.metric(
+                "Questions evaluated",
+                str(eval_summary["total"]),
+                width="stretch",
+            )
+            st.caption(f"k=5 · {eval_summary['total']} questions")
         else:
-            st.caption("No evaluation results found yet (`data/eval/eval_final.csv`).")
+            st.caption("No evaluation results found (`data/eval/eval_final.csv`).")
 
-# Styled header
-with st.container(border=True):
-    header_left, header_right = st.columns([4, 1], vertical_alignment="center")
-    with header_left:
-        st.title("AI voice RAG assistant", icon=":material/mic:")
+# Header
+with st.container(border=True, key="header_card"):
+    h_left, h_right = st.columns([4, 1], vertical_alignment="center")
+    with h_left:
+        st.title("Pakistan Tax & Rules Assistant", icon=":material/gavel:")
         st.caption(
-            "Grounded document Q&A by voice or text, with verified page-level citations and safe abstention."
+            "Ask questions across official tax, citizenship, passport, and driving documents with page-level citations."
         )
-    with header_right:
+    with h_right:
         if active_collection is not None:
             st.badge(
                 f"PDF: {st.session_state['upload_pdf_name']}",
@@ -290,80 +426,76 @@ with st.container(border=True):
                 color="blue",
             )
 
-# Query bar
-with st.container(border=True):
-    q_col, btn_col = st.columns([5, 1], vertical_alignment="bottom")
-    with q_col:
-        question = st.text_input(
-            "Ask a question about your documents",
-            placeholder="e.g., What conditions must a trading house meet for exemption?",
-            icon=":material/search:",
-        )
-    with btn_col:
-        ask_clicked = st.button(
-            "Ask",
-            type="primary",
-            icon=":material/auto_awesome:",
-            width="stretch",
-        )
-
-    if voice_transcript:
-        question = voice_transcript
-        st.caption(f":material/mic: **You asked:** {question}")
-
-# Answer flow
-if (ask_clicked or voice_triggered) and question.strip():
-    with st.spinner("Searching documents and generating answer..."):
-        try:
-            if active_collection is not None:
-                out = answer_from_collection(question.strip(), active_collection, k=k)
-            else:
-                out = answer_question(question.strip(), k=k)
-        except Exception as e:
-            st.error(f"Something went wrong: {e}", icon=":material/error:")
-            st.stop()
-
-    answer_text = (out.get("answer") or "").strip()
-    is_abstained = ABSTENTION_TEXT in answer_text.lower()
-
-    with st.container(border=True):
-        st.subheader("Answer", icon=":material/auto_awesome:")
-        if is_abstained:
-            st.warning(
-                "The retrieved passages do not contain enough information to answer this question.",
-                icon=":material/search_off:",
-                title="Not found in the documents",
-            )
+# Past chat history
+for msg in st.session_state.messages:
+    with st.chat_message(msg["role"]):
+        if msg["role"] == "user":
+            st.markdown(msg["content"])
         else:
-            st.markdown(answer_text)
+            render_assistant_message(msg)
 
-        if out.get("citations_flagged"):
-            st.warning(
-                "These citations were not found in the retrieved passages: "
-                + ", ".join(out["citations_flagged"]),
-                icon=":material/warning:",
-                title="Unverified citations",
-            )
+# Empty-state example buttons
+clicked_example: str | None = None
+if not st.session_state.messages:
+    with st.container(border=True):
+        st.markdown("**:material/lightbulb: Try an example question**")
+        col1, col2 = st.columns(2)
+        for i, q in enumerate(EXAMPLE_QUESTIONS):
+            target = col1 if i % 2 == 0 else col2
+            with target:
+                if st.button(q, key=f"example_{i}", width="stretch"):
+                    clicked_example = q
 
-        # Deduplicated document + page citations
-        seen_citations: list[tuple[str, int]] = []
-        for c in out.get("chunks", []):
-            key = (str(c["title"]), int(c["page"]))
-            if key not in seen_citations:
-                seen_citations.append(key)
+# Chat input
+typed_prompt = st.chat_input(
+    "Ask a question about Pakistan tax, citizenship, passports, or driving rules..."
+)
+prompt = typed_prompt or voice_prompt or clicked_example
 
-        if seen_citations and not is_abstained:
-            st.caption("Citations (document + page)")
-            citation_line = "  ".join(
-                f":blue-badge[{title} · p.{page}]" for title, page in seen_citations
-            )
-            st.markdown(citation_line)
+if prompt and prompt.strip():
+    clean_prompt = prompt.strip()
+    source_mode = (
+        f"uploaded:{st.session_state['upload_pdf_name']}"
+        if active_collection is not None
+        else "fixed_corpus"
+    )
+    st.session_state.messages.append(
+        {"id": uuid.uuid4().hex, "role": "user", "content": clean_prompt}
+    )
 
-    st.subheader("Sources", icon=":material/menu_book:")
-    for c in out.get("chunks", []):
-        with st.container(border=True):
-            with st.expander(
-                f"{c['title']} — page {c['page']} (score {c['score']})",
-                icon=":material/description:",
-            ):
-                st.write(c["text"])
+    with st.chat_message("user"):
+        st.markdown(clean_prompt)
+
+    with st.chat_message("assistant"):
+        with st.spinner("Searching documents..."):
+            try:
+                if active_collection is not None:
+                    out = answer_from_collection(clean_prompt, active_collection, k=k)
+                else:
+                    out = answer_question(clean_prompt, k=k)
+            except Exception as e:
+                st.error(f"Something went wrong: {e}", icon=":material/error:")
+                st.stop()
+
+        answer_text = (out.get("answer") or "").strip()
+        is_abstained = ABSTENTION_TEXT in answer_text.lower()
+        assistant_msg = {
+            "id": uuid.uuid4().hex,
+            "role": "assistant",
+            "question": clean_prompt,
+            "content": answer_text,
+            "chunks": out.get("chunks") or [],
+            "citations_flagged": out.get("citations_flagged") or [],
+            "abstained": is_abstained,
+            "source_mode": source_mode,
+        }
+        st.session_state.messages.append(assistant_msg)
+    st.rerun()
+
+# Footer disclaimer
+st.html(
+    '<div class="app-footer">'
+    "Answers are generated from official documents and are not professional tax or legal advice. "
+    "Verify with FBR or a qualified advisor."
+    "</div>"
+)
